@@ -41,16 +41,13 @@ defaults:
       permalink: /projects/:path/
       layout: project
 email: quincy@waysidemapping.org
-youtube_page: "@waysidemapping"
+youtube_page: "@waysidesurveys"
 twitch: waysidemapping
 wikipedia: Quincylvania
 github: waysidemapping
 kofi: waysidemapping
 openstreetmap: quincylvania
 linkedin: quincy-morgan
-slack_page: /slack/
-bluesky: waysidemapping.org
-mastodon: waysidemapping@mastodon.social
 facebook: waysidemapping
 instagram: waysidemapping
 rss: /feed.xml
